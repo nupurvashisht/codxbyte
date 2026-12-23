@@ -1,0 +1,25 @@
+Homepage photos added December 2026, from Unsplash (https://unsplash.com/license).
+The Unsplash licence allows free commercial use; attribution is appreciated but not required.
+
+hero-digital-marketing.webp   Luke Chesser        https://unsplash.com/photos/JKUTrJ4vK00
+about-social-strategy.webp    Walls.io            https://unsplash.com/photos/sckgeg8lNMY
+mobile-ad-phone.webp          Erik Mclean         https://unsplash.com/photos/FY_xYSwHRaM
+audience-phone-night.webp     Fenghua             https://unsplash.com/photos/KUF0ouoKWzs
+team-analytics-meeting.webp   Walls.io            https://unsplash.com/photos/-jz_6IlCGYw
+growth-chart-laptop.webp      Jakub Zerdzicki     https://unsplash.com/photos/ynllMMWBdi0
+
+Inner page hero images (services, blog and each service page):
+hero-services-team.webp  Vitaly Gariev  https://unsplash.com/photos/diverse-team-collaborating-around-a-computer-screen-Y32qbykD69g
+hero-blog-writing.webp  Quilia  https://unsplash.com/photos/person-typing-on-laptop-computer-3GZNPBLImWc
+hero-affiliate-marketing.webp  SumUp  https://unsplash.com/photos/a-person-sitting-in-a-chair-with-a-laptop-and-a-credit-card-ShB9pI4mpRg
+hero-digital-marketing-laptop.webp  Campaign Creators  https://unsplash.com/photos/person-using-macbook-pro-pypeCEaJeZY
+hero-email-marketing.webp  Stephen Phillips - Hostreviews.co.uk  https://unsplash.com/photos/black-laptop-computer-3Mhgvrk4tjM
+hero-influencer-marketing.webp  Detail .co  https://unsplash.com/photos/man-filming-himself-with-a-smartphone-on-a-tripod-5MRJkV_la-w
+hero-mobile-advertising.webp  Balázs Kétyi  https://unsplash.com/photos/smartphone-displaying-environmental-data-dashboard-sScmok4Iq1o
+hero-programmatic.webp  Stephen Dawson  https://unsplash.com/photos/turned-on-monitoring-screen-qwtCeJ5cLYs
+hero-sem.webp  SumUp  https://unsplash.com/photos/a-person-sitting-in-front-of-a-laptop-computer-KqiykWgHBtQ
+hero-seo.webp  Growtika  https://unsplash.com/photos/a-computer-screen-with-a-rocket-on-top-of-it-70L6WwrvSC0
+hero-social-media.webp  Shutter Speed  https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-social-media-icons-on-it-a_lBsEZZjWc
+hero-video-marketing.webp  Sam McGhee  https://unsplash.com/photos/person-sitting-in-front-bookshelf-KieCLNzKoBo
+hero-web-development.webp  Arnold Francisca  https://unsplash.com/photos/turned-on-macbook-pro-wit-programming-codes-display-f77Bh3inUpE
+hero-web-marketing.webp  Campaign Creators  https://unsplash.com/photos/person-using-macbook-pro-OGOWDVLbMSc

@@ -1,0 +1,420 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nexwave Global | Performance and Programmatic Digital Advertising</title>
+    <meta name="theme-color" content="#031f18" />
+    <link rel="icon" href="assets/img/logo.webp" type="image/webp" />
+    <link rel="preload" href="assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/fraunces-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/img/hero-digital-marketing.webp" as="image" />
+    <link rel="stylesheet" href="assets/css/vendor.css" />
+    <link rel="stylesheet" href="assets/css/home.css" />
+    <script>document.documentElement.classList.add("js");</script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+
+    <header class="nx-header" data-header>
+      <div class="container">
+        <nav class="nx-nav" aria-label="Main navigation">
+          <a class="nx-brand" href="index.html"><img class="nx-brand__logo" src="assets/img/logo.webp" alt="Iwavedigital" width="640" height="209" /></a>
+          <button class="nx-burger" type="button" data-bs-toggle="offcanvas" data-bs-target="#mainNav" aria-controls="mainNav" aria-label="Open menu"><span></span><span></span></button>
+          <div class="offcanvas-lg offcanvas-end nx-offcanvas" tabindex="-1" id="mainNav" aria-label="Menu">
+            <div class="offcanvas-header">
+              <a class="nx-brand" href="index.html"><img class="nx-brand__logo" src="assets/img/logo.webp" alt="Iwavedigital" width="640" height="209" /></a>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas" aria-label="Close menu"></button>
+            </div>
+            <div class="offcanvas-body">
+              <ul class="nx-links">
+                <li><a class="is-active" href="index.html" aria-current="page">Home</a></li>
+                <li><a href="about/index.html">About Us</a></li>
+                <li class="nx-dd">
+                  <a href="services/index.html">Services</a>
+                  <button type="button" class="nx-dd__btn" aria-expanded="false" aria-controls="ddMenu" aria-label="Show service links" data-dd></button>
+                  <div class="nx-dd__menu" id="ddMenu">
+                    <ul>
+                      <li><a href="services/mobile-advertising/index.html">Mobile Advertising</a></li>
+                      <li><a href="services/web-marketing/index.html">Web Marketing</a></li>
+                      <li><a href="services/programmatic-solutions/index.html">Programmatic Solutions</a></li>
+                      <li><a href="services/email-marketing/index.html">Email Marketing</a></li>
+                      <li><a href="services/affiliate-marketing/index.html">Affiliate Marketing</a></li>
+                      <li><a href="services/video-marketing/index.html">Video Advertising</a></li>
+                      <li><a href="services/digital-marketing/index.html">Digital Marketing</a></li>
+                      <li><a href="services/social-media-marketing/index.html">Social Media Marketing</a></li>
+                      <li><a href="services/influencer-marketing/index.html">Influencer Marketing Solutions</a></li>
+                      <li><a href="services/web-development/index.html">Web Development Services</a></li>
+                      <li><a href="services/seo-services/index.html">SEO</a></li>
+                      <li><a href="services/sem/index.html">SEM</a></li>
+                    </ul>
+                  </div>
+                </li>
+                <li><a href="blog/index.html">Blog</a></li>
+                <li><a class="nx-btn nx-btn--gold" href="contact/index.html">Contact <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a></li>
+              </ul>
+            </div>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main id="main">
+      <!--
+        PARALLAX SYSTEM (see assets/js/home.js)
+        data-speed="n"   the element travels at a different rate from the page. Positive lags behind (reads as far away),
+                         negative overtakes the scroll (reads as close). Inside the hero the travel is n x hero height.
+        data-pan="n"     an image pans inside its clipped frame, n percent each way.
+        data-drift="n"   rows loop sideways on their own, about 4n px a second (sign gives direction); in the hero the
+                         outlined word instead slides n percent of the screen width as the hero scrolls away.
+        data-depth="n"   hero layers also follow the pointer, n pixels at the edge of the screen.
+      -->
+
+      <!-- HERO: five depth planes -->
+      <section class="nx-hero" data-hero>
+        <div class="nx-hero__bg" data-speed="0.42" aria-hidden="true">
+          <div class="nx-hero__bg-inner" data-depth="-14"><img src="assets/img/hero-digital-marketing.webp" alt="" width="2400" height="1600" fetchpriority="high" /></div>
+        </div>
+        <div class="nx-hero__shade" aria-hidden="true"></div>
+
+        <div class="nx-hero__word" data-speed="0.26" aria-hidden="true"><span data-drift="-14">Nexwave Global</span></div>
+
+        <svg class="nx-hero__waves" viewBox="0 0 1440 600" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+          <g data-speed="0.08"><path d="M0 420c180 0 180-120 360-120s180 120 360 120 180-120 360-120 180 120 360 120" /></g>
+          <g data-speed="0.18"><path d="M0 470c180 0 180-120 360-120s180 120 360 120 180-120 360-120 180 120 360 120" /></g>
+          <g data-speed="0.3"><path d="M0 520c180 0 180-120 360-120s180 120 360 120 180-120 360-120 180 120 360 120" /></g>
+        </svg>
+
+        <div class="container nx-hero__content" data-speed="0.14">
+          <div data-depth="5">
+            <p class="nx-eyebrow nx-eyebrow--light" data-hero-item>Performance &amp; Programmatic Advertising</p>
+            <h1 class="nx-hero__title">
+              <span class="ln"><span data-hero-line>Performance And Programmatic</span></span>
+              <span class="ln"><span data-hero-line>Digital Advertising</span></span>
+              <span class="ln"><span data-hero-line class="gold">Driving Real Business Growth</span></span>
+            </h1>
+            <p class="nx-hero__text" data-hero-item>
+              At Nexwave Global, we help brands grow faster with smart, data-driven advertising strategies. From performance marketing to global campaign execution, we focus on quality traffic on app and web based campaigns, expert-led
+              campaigns are designed to reach the right audience, at the right time, across the most effective digital channels.
+            </p>
+            <div class="nx-hero__actions" data-hero-item>
+              <a class="nx-btn nx-btn--gold" href="contact/index.html">Contact Us <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+              <a class="nx-btn nx-btn--ghost" href="services/index.html">Our Services</a>
+            </div>
+          </div>
+        </div>
+
+        <!-- foreground glass cards: each on its own plane -->
+        <div class="nx-float nx-float--a" data-speed="-0.34" aria-hidden="true">
+          <div class="nx-float__card" data-depth="22" data-hero-item><span class="nx-float__dot"></span><span><strong>50M</strong> clicks per month</span></div>
+        </div>
+        <div class="nx-float nx-float--b" data-speed="-0.62" aria-hidden="true">
+          <div class="nx-float__card" data-depth="38" data-hero-item><strong>500+</strong><span>Advertisers</span></div>
+        </div>
+        <div class="nx-float nx-float--c" data-speed="-0.18" aria-hidden="true">
+          <div class="nx-float__card nx-float__card--gold" data-depth="12" data-hero-item><strong>1000+</strong><span>Publishers</span></div>
+        </div>
+
+        <a class="nx-hero__cue" href="#about" data-speed="-0.4"><span>Scroll</span><i aria-hidden="true"></i></a>
+      </section>
+
+      <!-- STATS: overtakes the hero as it leaves -->
+      <section class="nx-stats" aria-label="Nexwave Global in numbers">
+        <div class="container">
+          <dl class="nx-stats__card" data-speed="-0.9">
+            <div><dt>Advertisers</dt><dd><span data-count="500">500</span></dd></div>
+            <div><dt>Publishers</dt><dd><span data-count="1000">1000</span></dd></div>
+            <div><dt>Years of experience</dt><dd><span data-count="10">10</span>+</dd></div>
+            <div><dt>Clicks per month</dt><dd><span data-count="50">50</span>M</dd></div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- SERVICE BANDS: two rows drift against each other with the scroll -->
+      <div class="nx-bands" aria-hidden="true">
+        <div class="nx-bands__row" data-drift="-16">
+          <span>Mobile Advertising</span><span>Web Marketing</span><span>Programmatic Solutions</span><span>Email Marketing</span><span>Affiliate Marketing</span><span>Video Advertising</span>
+          <span>Mobile Advertising</span><span>Web Marketing</span><span>Programmatic Solutions</span><span>Email Marketing</span><span>Affiliate Marketing</span><span>Video Advertising</span>
+        </div>
+        <div class="nx-bands__row nx-bands__row--outline" data-drift="16">
+          <span>Digital Marketing</span><span>Social Media Marketing</span><span>Influencer Marketing</span><span>Web Development</span><span>SEO</span><span>SEM</span>
+          <span>Digital Marketing</span><span>Social Media Marketing</span><span>Influencer Marketing</span><span>Web Development</span><span>SEO</span><span>SEM</span>
+        </div>
+      </div>
+
+      <!-- ABOUT: layered collage, every piece on its own plane -->
+      <section class="nx-section nx-about" id="about">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-6 order-lg-2">
+              <p class="nx-eyebrow" data-reveal>About Us</p>
+              <h2 class="nx-h2" data-reveal>Driving Growth with Performance Advertising &amp; Smart Automation</h2>
+              <p data-reveal><strong>Nexwave Global</strong> is a growth-driven digital advertising and automation company helping brands scale efficiently in a fast-evolving digital ecosystem. We combine performance marketing expertise with AI-powered solutions to deliver measurable results, operational efficiency, and sustainable growth.</p>
+              <p data-reveal>We partner with advertisers, app owners, and publishers worldwide to create data-led strategies that convert traffic into real business outcomes.</p>
+              <p data-reveal>Our team of digital strategists, performance marketers, and technology specialists focuses on driving ROI by aligning business goals with high-impact advertising, automation, and AI-driven engagement systems that grow with your business.</p>
+              <a class="nx-link" href="about/index.html" data-reveal>About Us <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            </div>
+            <div class="col-lg-6 order-lg-1">
+              <div class="nx-collage">
+                <div class="nx-collage__frame" data-speed="0.7" aria-hidden="true"></div>
+                <figure class="nx-collage__main nx-frame"><img data-pan="9" src="assets/img/about-social-strategy.webp" alt="Whiteboard content plan mapping Twitter, TikTok, Instagram and Facebook posts across the week" width="1600" height="1067" loading="lazy" /></figure>
+                <div class="nx-collage__sub" data-speed="-1.1">
+                  <figure class="nx-frame"><img data-pan="7" src="assets/img/office-meeting.webp" alt="" width="1200" height="800" loading="lazy" /></figure>
+                </div>
+                <div class="nx-collage__badge" data-speed="-1.8" aria-hidden="true"><strong>10+</strong><span>years in performance advertising</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SERVICES EXPLORER -->
+      <section class="nx-section nx-services" id="services">
+        <span class="nx-services__num" data-speed="1.4" aria-hidden="true">12</span>
+        <div class="container">
+          <div class="nx-services__head">
+            <div>
+              <p class="nx-eyebrow" data-reveal>What We Do</p>
+              <h2 class="nx-h2" data-reveal>Our Services</h2>
+            </div>
+            <a class="nx-btn nx-btn--dark" href="services/index.html" data-reveal>More Details <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+          </div>
+          <div class="nx-explorer" data-explorer>
+            <ul class="nx-explorer__list" role="tablist" aria-label="Services" aria-orientation="vertical">
+              <li><button role="tab" type="button" class="is-active" aria-selected="true" data-svc data-img="mobile-ad-phone" data-title="Mobile Advertising" data-href="services/mobile-advertising/index.html" data-text="Mobile devices have transformed the way consumers discover, engage, and purchase from brands..."><i>01</i>Mobile Advertising</button></li>
+              <li><button role="tab" type="button" aria-selected="false" tabindex="-1" data-svc data-img="service-web-marketing" data-title="Web Marketing" data-href="services/web-marketing/index.html" data-text="Mobile devices have transformed the way consumers discover, engage, and purchase from brands..."><i>02</i>Web Marketing</button></li>
+              <li><button role="tab" type="button" aria-selected="false" tabindex="-1" data-svc data-img="service-programmatic-solutions" data-title="Programmatic Solutions" data-href="services/programmatic-solutions/index.html" data-text="Programmatic advertising uses data and automation to serve the right ad to the right person at the right time..."><i>03</i>Programmatic Solutions</button></li>
+              <li><button role="tab" type="button" aria-selected="false" tabindex="-1" data-svc data-img="service-email-marketing" data-title="Email Marketing" data-href="services/email-marketing/index.html" data-text="Email marketing remains one of the most cost-effective ways to nurture leads, build customer loyalty, and drive repeat sales..."><i>04</i>Email Marketing</button></li>
+              <li><button role="tab" type="button" aria-selected="false" tabindex="-1" data-svc data-img="service-video-marketing" data-title="Video Marketing" data-href="services/video-marketing/index.html" data-text="In today’s digital-first landscape, video has become one of the most influential formats for capturing attention and influencing user decisions..."><i>05</i>Video Marketing</button></li>
+              <li><button role="tab" type="button" aria-selected="false" tabindex="-1" data-svc data-img="service-affiliate-marketing" data-title="Affiliate Marketing" data-href="services/affiliate-marketing/index.html" data-text="Affiliate marketing lets your brand partner with trusted publishers and influencers to drive sales and leads on a performance-based model..."><i>06</i>Affiliate Marketing</button></li>
+              <li><button role="tab" type="button" aria-selected="false" tabindex="-1" data-svc data-img="service-digital-marketing" data-title="Digital Marketing" data-href="services/digital-marketing/index.html" data-text="In today’s competitive digital landscape, visibility alone isn’t enough. Businesses need targeted..."><i>07</i>Digital Marketing</button></li>
+              <li><button role="tab" type="button" aria-selected="false" tabindex="-1" data-svc data-img="service-influencer-marketing" data-title="Influencer Marketing" data-href="services/influencer-marketing/index.html" data-text="Influencer marketing has become one of the most powerful ways for brands to connect with audiences in an authentic and credible manner..."><i>08</i>Influencer Marketing</button></li>
+              <li><button role="tab" type="button" aria-selected="false" tabindex="-1" data-svc data-img="service-social-media-marketing" data-title="Social Media Marketing" data-href="services/social-media-marketing/index.html" data-text="Social media is where your audience spends time, interacts, and discovers brands. Strategic social media marketing helps businesses build relationship..."><i>09</i>Social Media Marketing</button></li>
+              <li><button role="tab" type="button" aria-selected="false" tabindex="-1" data-svc data-img="service-web-development" data-title="Web Development" data-href="services/web-development/index.html" data-text="A well-designed website is the cornerstone of digital presence..."><i>10</i>Web Development</button></li>
+              <li><button role="tab" type="button" aria-selected="false" tabindex="-1" data-svc data-img="service-seo-services" data-title="SEO" data-href="services/seo-services/index.html" data-text="Search Engine Optimization (SEO) improves your website’s visibility on search engines, driving long-term, sustainable traffic..."><i>11</i>SEO</button></li>
+              <li><button role="tab" type="button" aria-selected="false" tabindex="-1" data-svc data-img="service-sem" data-title="SEM" data-href="services/sem/index.html" data-text="Search Engine Marketing helps businesses appear at the top of search results through paid ads..."><i>12</i>SEM</button></li>
+            </ul>
+            <div class="nx-explorer__panel" role="tabpanel" aria-live="polite">
+              <div class="nx-explorer__art nx-frame"><img data-pan="7" data-panel-img src="assets/img/mobile-ad-phone.webp" alt="" width="1200" height="800" /></div>
+              <div class="nx-explorer__body">
+                <h3 data-panel-title>Mobile Advertising</h3>
+                <p data-panel-text>Mobile devices have transformed the way consumers discover, engage, and purchase from brands...</p>
+                <a class="nx-link" data-panel-link href="services/mobile-advertising/index.html">Discover More <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- DEPTH WINDOW: photo, headline and cards on separate planes -->
+      <section class="nx-depth" aria-labelledby="depthTitle">
+        <div class="nx-depth__bg nx-frame" aria-hidden="true"><img data-pan="10" src="assets/img/audience-phone-night.webp" alt="" width="2400" height="1600" loading="lazy" /></div>
+        <div class="nx-depth__shade" aria-hidden="true"></div>
+        <div class="container nx-depth__content">
+          <div data-speed="-0.5">
+            <p class="nx-eyebrow nx-eyebrow--light">How We Deliver</p>
+            <h2 class="nx-depth__title" id="depthTitle">The right audience.<br /><em>The right time.</em><br />The right channel.</h2>
+          </div>
+        </div>
+        <div class="nx-depth__card nx-depth__card--a" data-speed="-1.6" aria-hidden="true"><span>Mobile</span>In-App Traffic &amp; OEMs</div>
+        <div class="nx-depth__card nx-depth__card--b" data-speed="-2.6" aria-hidden="true"><span>Programmatic</span>SSP &amp; DSP</div>
+        <div class="nx-depth__card nx-depth__card--c" data-speed="-1" aria-hidden="true"><span>Web</span>Native Ads &amp; E-Mailers</div>
+      </section>
+
+      <!-- INVENTORY: the two panels, and the tiles inside them, travel at different rates -->
+      <section class="nx-section nx-inv">
+        <div class="nx-inv__rings" data-speed="1.6" aria-hidden="true"></div>
+        <div class="container">
+          <p class="nx-eyebrow nx-eyebrow--light" data-reveal>Our Inventory</p>
+          <h2 class="nx-h2 nx-h2--light" data-reveal>Mobile and Web Inventory Channels</h2>
+          <div class="row g-4 mt-2 nx-inv__cols">
+            <div class="col-lg-6">
+              <article class="nx-inv__panel" data-speed="0.3">
+                <header><span class="nx-tag">Mobile Inventory</span><h3>Mobile Inventory Channels</h3></header>
+                <ul class="nx-tiles">
+                  <li class="nx-frame"><img data-pan="8" src="assets/img/service-programmatic-solutions.webp" alt="" width="1200" height="800" loading="lazy" /><span>SSP &amp; DSP</span></li>
+                  <li class="nx-frame" data-speed="-0.55"><img data-pan="8" src="assets/img/project-retail.webp" alt="" width="1200" height="800" loading="lazy" /><span>OEMs</span></li>
+                  <li class="nx-frame"><img data-pan="8" src="assets/img/mobile-ad-phone.webp" alt="" width="1600" height="1067" loading="lazy" /><span>In-App Traffic</span></li>
+                  <li class="nx-frame" data-speed="-0.55"><img data-pan="8" src="assets/img/service-social-media-marketing.webp" alt="" width="1200" height="800" loading="lazy" /><span>Push Notifications</span></li>
+                </ul>
+              </article>
+            </div>
+            <div class="col-lg-6">
+              <article class="nx-inv__panel" data-speed="-0.6">
+                <header><span class="nx-tag">Web Inventory</span><h3>Web Inventory Channels</h3></header>
+                <ul class="nx-tiles">
+                  <li class="nx-frame"><img data-pan="8" src="assets/img/service-web-development.webp" alt="" width="1200" height="800" loading="lazy" /><span>Inhouse-web Inventories</span></li>
+                  <li class="nx-frame" data-speed="-0.55"><img data-pan="8" src="assets/img/service-web-marketing.webp" alt="" width="1200" height="800" loading="lazy" /><span>Native Ads</span></li>
+                  <li class="nx-frame"><img data-pan="8" src="assets/img/service-email-marketing.webp" alt="" width="1200" height="800" loading="lazy" /><span>E-Mailers</span></li>
+                  <li class="nx-frame" data-speed="-0.55"><img data-pan="8" src="assets/img/project-ecommerce.webp" alt="" width="1200" height="800" loading="lazy" /><span>E-commerce</span></li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- WHO WE ARE -->
+      <section class="nx-section nx-who">
+        <div class="container">
+          <div class="row g-5 align-items-center">
+            <div class="col-lg-5">
+              <div class="nx-who__media">
+                <div class="nx-who__frame" data-speed="0.8" aria-hidden="true"></div>
+                <div class="nx-who__photo nx-frame"><img data-pan="10" src="assets/img/team-analytics-meeting.webp" alt="Marketing team planning a campaign around a table, with analytics on the screen behind them" width="1400" height="1671" loading="lazy" /></div>
+                <p class="nx-who__quote" data-speed="-1.4">Driven by Clarity.<br /><em>Built for Growth.</em></p>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <p class="nx-eyebrow" data-reveal>Who We Are</p>
+              <h2 class="nx-h2" data-reveal>A Performance-Driven Digital Growth Partner</h2>
+              <p class="nx-lead" data-reveal>We are a team of digital strategists, performance marketers, and technology specialists focused on driving measurable business growth. Our approach blends performance advertising with intelligent automation to help brands scale efficiently across global markets.</p>
+              <p data-reveal>By aligning business objectives with data-led strategies, we build systems that convert traffic into real, sustainable outcomes.</p>
+              <div class="nx-pmv">
+                <article data-reveal><h3>Our Purpose</h3><p>Driven by Clarity. Built for Growth.</p></article>
+                <article data-reveal><h3>Our Mission</h3><p>To empower brands with transparent advertising, smart automation, and data-driven decision-making that delivers scalable and sustainable growth.</p></article>
+                <article data-reveal><h3>Our Vision</h3><p>To become a globally trusted digital growth partner, recognized for performance excellence, innovation, and long-term client success.</p></article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- NETWORK: each row drifts sideways at its own rate and direction -->
+      <section class="nx-section nx-clients" aria-labelledby="netTitle">
+        <div class="container">
+          <p class="nx-eyebrow" data-reveal>Our Network</p>
+          <h2 class="nx-h2" id="netTitle" data-reveal>Brands, Partners &amp; Platforms That Trust Us</h2>
+        </div>
+        <div class="nx-net">
+          <div class="nx-net__group">
+            <h3 class="nx-net__label container">Our Clients</h3>
+            <div class="nx-net__track" data-drift="-12">
+              <ul><li>Guvi</li><li>Soulflower</li><li>Portronics</li><li>Dot&amp;Key</li><li>Air Asia</li><li>Klook</li><li>Pdf filler</li><li>Bybit</li><li>Boylesports</li><li>Vix</li><li>BBVA</li></ul>
+              <ul aria-hidden="true"><li>Guvi</li><li>Soulflower</li><li>Portronics</li><li>Dot&amp;Key</li><li>Air Asia</li><li>Klook</li><li>Pdf filler</li><li>Bybit</li><li>Boylesports</li><li>Vix</li><li>BBVA</li></ul>
+            </div>
+          </div>
+          <div class="nx-net__group">
+            <h3 class="nx-net__label container">Strategic Partners</h3>
+            <div class="nx-net__track nx-net__track--alt" data-drift="18">
+              <ul><li>Thinkmobile</li><li>Rank my app</li><li>Thing or two</li><li>Appalgo</li><li>Globewidemedia</li><li>Edge</li><li>Moblin</li><li>Sidelinegroup</li></ul>
+              <ul aria-hidden="true"><li>Thinkmobile</li><li>Rank my app</li><li>Thing or two</li><li>Appalgo</li><li>Globewidemedia</li><li>Edge</li><li>Moblin</li><li>Sidelinegroup</li></ul>
+            </div>
+          </div>
+          <div class="nx-net__group">
+            <h3 class="nx-net__label container">Industry Associations</h3>
+            <div class="nx-net__track" data-drift="-22">
+              <ul><li>Meta</li><li>Google</li><li>Taboola</li><li>mgid</li><li>Outbrain</li></ul>
+              <ul aria-hidden="true"><li>Meta</li><li>Google</li><li>Taboola</li><li>mgid</li><li>Outbrain</li></ul>
+              <ul aria-hidden="true"><li>Meta</li><li>Google</li><li>Taboola</li><li>mgid</li><li>Outbrain</li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- BLOG: lead column and side column move at different rates -->
+      <section class="nx-section nx-blog">
+        <div class="container">
+          <div class="nx-services__head">
+            <div>
+              <p class="nx-eyebrow" data-reveal>Our Blogs</p>
+              <h2 class="nx-h2" data-reveal>Latest News &amp; Updates</h2>
+            </div>
+            <a class="nx-btn nx-btn--dark" href="blog/index.html" data-reveal>All Posts <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+          </div>
+          <div class="nx-blog__grid">
+            <div class="nx-blog__lead" data-speed="0.35">
+              <a class="nx-post nx-post--lead" href="blog/ctv-vs-ott-advertising-difference/index.html">
+                <div class="nx-post__art nx-frame"><img data-pan="8" src="assets/img/service-video-marketing.webp" alt="Professional video camera on a production set" width="1200" height="800" loading="lazy" /></div>
+                <div class="nx-post__body">
+                  <span class="nx-post__meta">Programmatic &middot; 13 Jan 2026</span>
+                  <h3>CTV vs. OTT Advertising: What’s the Difference?</h3>
+                  <span class="nx-link">Discover More <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+                </div>
+              </a>
+            </div>
+            <div class="nx-blog__side" data-speed="-0.7">
+              <a class="nx-post" href="blog/dsp-vs-ssp-beginners-guide/index.html">
+                <div class="nx-post__art nx-frame"><img data-pan="8" src="assets/img/service-programmatic-solutions.webp" alt="Laptop showing a campaign performance dashboard" width="1200" height="800" loading="lazy" /></div>
+                <div class="nx-post__body">
+                  <span class="nx-post__meta">Programmatic &middot; 13 Jan 2026</span>
+                  <h3>DSP vs. SSP: A Simple Explanation for Beginners</h3>
+                  <span class="nx-link">Discover More <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+                </div>
+              </a>
+              <a class="nx-post" href="blog/vta-vs-cta-attribution-models/index.html">
+                <div class="nx-post__art nx-frame"><img data-pan="8" src="assets/img/service-seo-services.webp" alt="Performance report on a screen" width="1200" height="800" loading="lazy" /></div>
+                <div class="nx-post__body">
+                  <span class="nx-post__meta">Programmatic &middot; 13 Jan 2026</span>
+                  <h3>VTA vs. CTA: Understanding Attribution Models</h3>
+                  <span class="nx-link">Discover More <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></span>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA: the card is a window onto a deeper photo -->
+      <section class="nx-cta">
+        <div class="container">
+          <div class="nx-cta__card">
+            <div class="nx-cta__photo nx-frame" aria-hidden="true"><img data-pan="14" src="assets/img/growth-chart-laptop.webp" alt="" width="2000" height="1334" loading="lazy" /></div>
+            <div class="nx-cta__inner" data-speed="-0.45">
+              <p class="nx-eyebrow nx-eyebrow--light">Get In Contact</p>
+              <h2 class="nx-h2 nx-h2--light">Ready to Scale Your Business Digitally?</h2>
+              <p>Let’s discuss how performance marketing, influencer outreach, and smart media buying can accelerate your brand growth</p>
+              <a class="nx-btn nx-btn--gold" href="contact/index.html">Contact Us <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- TODO: add Nexwave Global's real email, address and social links here once confirmed -->
+    <footer class="nx-footer">
+      <div class="container nx-footer__inner" data-footer-inner>
+        <div class="row g-5">
+          <div class="col-lg-5">
+            <a class="nx-brand nx-brand--footer" href="index.html"><img class="nx-brand__logo" src="assets/img/logo.webp" alt="Iwavedigital" width="640" height="209" /></a>
+            <p class="nx-footer__tag">Driven by Clarity. Built for Growth.</p>
+            <a class="nx-btn nx-btn--gold" href="contact/index.html">Contact Us <svg class="ic" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6" /></svg></a>
+          </div>
+          <div class="col-5 col-lg-2 offset-lg-1">
+            <h2 class="nx-footer__h">Menu</h2>
+            <ul class="nx-footer__list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about/index.html">About Us</a></li>
+              <li><a href="services/index.html">Services</a></li>
+              <li><a href="blog/index.html">Blog</a></li>
+              <li><a href="contact/index.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="col-7 col-lg-4">
+            <h2 class="nx-footer__h">Services</h2>
+            <ul class="nx-footer__list nx-footer__list--2">
+              <li><a href="services/mobile-advertising/index.html">Mobile Advertising</a></li>
+              <li><a href="services/web-marketing/index.html">Web Marketing</a></li>
+              <li><a href="services/programmatic-solutions/index.html">Programmatic Solutions</a></li>
+              <li><a href="services/email-marketing/index.html">Email Marketing</a></li>
+              <li><a href="services/affiliate-marketing/index.html">Affiliate Marketing</a></li>
+              <li><a href="services/video-marketing/index.html">Video Advertising</a></li>
+              <li><a href="services/digital-marketing/index.html">Digital Marketing</a></li>
+              <li><a href="services/social-media-marketing/index.html">Social Media Marketing</a></li>
+              <li><a href="services/influencer-marketing/index.html">Influencer Marketing Solutions</a></li>
+              <li><a href="services/web-development/index.html">Web Development Services</a></li>
+              <li><a href="services/seo-services/index.html">SEO</a></li>
+              <li><a href="services/sem/index.html">SEM</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="nx-footer__bar"><p>© 2026 Nexwave Global. All Rights Reserved.</p></div>
+      </div>
+    </footer>
+
+    <script src="assets/vendor/gsap.min.js"></script>
+    <script src="assets/vendor/ScrollTrigger.min.js"></script>
+    <script src="assets/vendor/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/home.js" defer></script>
+  </body>
+</html>
